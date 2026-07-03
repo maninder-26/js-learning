@@ -1,0 +1,35 @@
+/* /* /* .box {
+  height: 200px;
+  width: 100px;
+  margin: 10px;
+  background-color: aquamarine;
+  border: 2px solid black;
+  text-align: center;
+} */
+
+/* .para{
+  color: aqua;
+}
+.newpara{
+  background-color:yellow;
+} */
+/* #one{
+  height: 100px;
+  width: 200px;
+   background-color: red;
+   color: white;
+   text-align: center;
+} */ 
+ button{
+  background-color: grey;
+ }
+ .dark{
+  background-color: black;
+  color: white;
+  /* height: 100px; */
+  /* width: 100px; */
+ }
+ .light{
+  background-color: white;
+  color: black;
+ }
